@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "42765500524",
+    "project_id": "restaurante-d4eac",
+    "storage_bucket": "restaurante-d4eac.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:42765500524:android:adbfc749374fcb8b951849",
+        "android_client_info": {
+          "package_name": "br.unisanta.appdesafio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBY3Z0yRss5XSrChVsJiJ2LXJCTAJmu6JQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
